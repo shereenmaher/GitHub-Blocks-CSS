@@ -1,0 +1,39 @@
+.container{
+    background-color: silver;
+    color: #484545;
+}
+h1{
+    color: #484545;
+    font-size: 150px;
+    text-align: center;
+    align-items: center;
+}
+.row-one{
+    background-color: aqua;
+    height: 896px;
+    display: flex;
+    justify-content:space-evenly;
+    
+}
+.row-two{
+    background-color: palevioletred;
+    height: 896px;
+    display: flex;
+    justify-content: center;
+    gap: 1000px  ;
+
+}
+.row-three{
+    background-color: palegreen;
+    display: flex;
+    justify-content:space-around;
+}
+.footer{
+    text-align: center;
+    height: 150px;
+    font-size: 72px;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
